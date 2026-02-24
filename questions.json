@@ -1,0 +1,207 @@
+{
+  "heading": "SE6_Understanding Cohesion and Transitions(MCQs)",
+  "topics": [
+    {
+      "heading": "Understanding Cohesion and Transitions (MCQs)",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Read the following passage. The underlined part sounds abrupt and disconnected. Which option rewrites it most smoothly using a subordinating conjunction?<br> <i>\"Ananya had been training for the inter-school swimming competition for four months. She woke up at five every morning to practise. Her coach believed she was ready.</i><b><i><u> The day of the competition arrived. Ananya's hands were trembling as she stood at the edge of the pool.</b></i></u>\""
+    ],
+    "options": [
+      { "text": "The day of the competition arrived, so Ananya's hands were trembling as she stood at the edge of the pool." },
+      { "text": "When the day of the competition arrived, Ananya's hands were trembling as she stood at the edge of the pool." },
+      { "text": "Although the day of the competition arrived, Ananya's hands were trembling as she stood at the edge of the pool." },
+      { "text": "The day of the competition arrived unless Ananya's hands were trembling as she stood at the edge of the pool." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "A teacher gave the following passage to four students and asked them to replace all the unnecessarily repeated words with the correct pronouns. Who rewrote it correctly?<br>\"<b><i>Grandma Sunita made the best biryani in the entire neighbourhood. Every Eid, Grandma Sunita would cook a huge pot of biryani and invite all the neighbours to Grandma Sunita's house. The neighbours always looked forward to Grandma Sunita's biryani more than anything else.</b></i>\""
+    ],
+    "options": [
+      { "text": "Faiz wrote: \"Grandma Sunita made the best biryani in the entire neighbourhood. Every Eid, them would cook a huge pot of biryani and invite all the neighbours to her house. The neighbours always looked forward to her biryani more than anything else.\"" },
+      { "text": "Rina wrote: \"Grandma Sunita made the best biryani in the entire neighbourhood. Every Eid, she would cook a huge pot of biryani and invite all the neighbours to her house. The neighbours always looked forward to her biryani more than anything else.\"" },
+      { "text": "Tarun wrote: \"Grandma Sunita made the best biryani in the entire neighbourhood. Every Eid, her would cook a huge pot of biryani and invite all the neighbours to she's house. The neighbours always looked forward to her biryani more than anything else.\"" },
+      { "text": "Mishi wrote: \"Grandma Sunita made the best biryani in the entire neighbourhood. Every Eid, she would cook a huge pot of biryani and invite all the neighbours to their house. The neighbours always looked forward to its biryani more than anything else.\"" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Read the four passages below. Which one contains an unclear pronoun reference?"
+    ],
+    "options": [
+      { "text": "\"Mira and her younger brother had been arguing since morning. By evening, her brother finally apologised and they made up.\"" },
+      { "text": "\"The principal called Rohan and his father into her office. She explained the situation to them calmly and asked them to resolve it.\"" },
+      { "text": "\"He told Max that he had won the first prize at the science fair.\"" },
+      { "text": "\"Jaya picked up her bag, said goodbye to her parents, and walked out the front door confidently.\"" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "A teacher gave the following passage to four students and asked them to rewrite it by replacing all repeated words with the correct pronouns. Who rewrote it correctly?<br><b><i>\"Karan and his little sister Pooja were very close. Karan always helped Pooja with Pooja's homework. Karan and Pooja spent every weekend cycling around the neighbourhood together.\"</b></i>"
+    ],
+    "options": [
+      { "text": "Neel wrote: \"Karan and his little sister Pooja were very close. He always helped Pooja with her homework. Them spent every weekend cycling around the neighbourhood together.\"" },
+      { "text": "Riya wrote: \"Karan and his little sister Pooja were very close. He always helped her with her homework. They spent every weekend cycling around the neighbourhood together.\"" },
+      { "text": "Tanya wrote: \"Karan and his little sister Pooja were very close. Him always helped she with she's homework. They spent every weekend cycling around the neighbourhood together.\"" },
+      { "text": "Arush wrote: \"Karan and his little sister Pooja were very close. He always helped her with her homework. Them spent every weekend cycling around the neighbourhood together.\"" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Read the four passages below. Which one contains an unclear pronoun reference that makes it confusing to understand?"
+    ],
+    "options": [
+      { "text": "\"Dev and his father argued all morning about the car. By afternoon, his father had calmed down and apologised.\"" },
+      { "text": "\"Leena told her best friend that she had been selected for the state-level debate competition, and the friend screamed in excitement.\"" },
+      { "text": "\"Riya called her coach after the match. The coach congratulated her on her excellent performance.\"" },
+      { "text": "\"Jayant was nervous about the presentation. He had prepared for it all week, but he still felt uneasy.\"" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Read the following passages. Which one contains a sentence that is clearly missing an obvious conjunction that would make the transition smoother?"
+    ],
+    "options": [
+      { "text": "\"Sia had always loved the outdoors. She went hiking every weekend with her family, and she knew the names of every bird and tree in the forest.\"" },
+      { "text": "\"Omar forgot to set his alarm the night before his exam. He woke up two hours late. He missed the first half of the paper entirely.\"" },
+      { "text": "\"The bakery had just opened, but the queue was already stretching around the corner. People had clearly been waiting since early morning.\"" },
+      { "text": "\"The power went out during the storm, so all the students had to stop working on their computers and move to the library instead.\"" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Read the following passage. The underlined words are repeated unnecessarily. Which option correctly replaces all the underlined parts with appropriate pronouns so the passage reads smoothly?<br>\"My neighbour Mrs Sharma grows vegetables in <b><i><u>Mrs Sharma's</b></i></u> garden all year round. Every Sunday, <b><i><u>Mrs Sharma </b></i></u> gives my family fresh tomatoes and spinach from <b><i><u>Mrs Sharma's</b></i></u> garden. My mother always thanks <b><i><u>Mrs Sharma</b></i></u> warmly.\""
+    ],
+    "options": [
+      { "text": "\"My neighbour Mrs Sharma grows vegetables in their garden all year round. Every Sunday, she gives my family fresh tomatoes and spinach from her garden. My mother always thanks her warmly.\"" },
+      { "text": "\"My neighbour Mrs Sharma grows vegetables in her garden all year round. Every Sunday, she gives my family fresh tomatoes and spinach from her garden. My mother always thanks her warmly.\"" },
+      { "text": "\"My neighbour Mrs Sharma grows vegetables in her garden all year round. Every Sunday, her gives my family fresh tomatoes and spinach from her garden. My mother always thanks she warmly.\"" },
+      { "text": "\"My neighbour Mrs Sharma grows vegetables in its garden all year round. Every Sunday, she gives my family fresh tomatoes and spinach from her garden. My mother always thanks them warmly.\"" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Read the four passages below. Which one correctly uses a demonstrative pronoun to avoid repeating a noun or idea?"
+    ],
+    "options": [
+      { "text": "\"The science teacher explained the experiment step by step. They were all paying close attention to her.\"" },
+      { "text": "\"Rohan spotted an old photograph tucked inside the book. He stared at the old photograph for a long time, trying to remember where he had seen it before.\"" },
+      { "text": "\"Alia had always wanted to learn the guitar, travel across Europe, and write a novel someday. These were the dreams she held onto every single day.\"" },
+      { "text": "\"The dog chased the ball across the park. It was a golden retriever with a bright red collar.\"" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Which of the following passages uses a connective that shows cause and effect?"
+    ],
+    "options": [
+      { "text": "\"The football match went on for ninety minutes. Meanwhile, the supporters waited anxiously outside the stadium.\"" },
+      { "text": "\"The little girl had been coughing and sneezing all week. Moreover, she had a high fever that wouldn't go down.\"" },
+      { "text": "\"The farmer had not watered his crops in over two weeks. As a result, most of the plants had begun to wither and dry out.\"" },
+      { "text": "\"The museum had an incredible collection of ancient artefacts. However, photography was strictly not allowed inside.\"" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "A teacher asked four students to fill in the blank in the passage below with the most suitable connective. Who chose correctly?<br><b><i>\"The young musician had been playing the violin since she was four years old. She had won three regional competitions before the age of twelve. She had also performed at the city concert hall twice. _______, when she auditioned for the national youth orchestra, she was not selected.\"</b></i>"
+    ],
+    "options": [
+      { "text": "Krish wrote: \"Furthermore, when she auditioned for the national youth orchestra, she was not selected.\"" },
+      { "text": "Anaya wrote: \"However, when she auditioned for the national youth orchestra, she was not selected.\"" },
+      { "text": "Farhan wrote: \"Therefore, when she auditioned for the national youth orchestra, she was not selected.\"" },
+      { "text": "Simra wrote: \"For instance, when she auditioned for the national youth orchestra, she was not selected.\"" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Complete the following sentence using the correct option:<br><b><i>When the magician made the elephant disappear in front of the entire crowd, the audience stared in complete __________, unable to believe what they had just witnessed.</b></i>"
+    ],
+    "options": [
+      { "text": "vermilion" },
+      { "text": "sallied forth" },
+      { "text": "stupefaction" },
+      { "text": "fill someone’s shoes" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "What is the meaning of the idiom “If the shoe fits”?"
+    ],
+    "options": [
+      { "text": "Accept a description or criticism if it is accurate." },
+      { "text": "Travel bravely into unknown situations." },
+      { "text": "Replace someone in a position of responsibility." },
+      { "text": "Feel shocked or astonished by an event." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "Complete the following sentence using the most appropriate option:<br><b><i>After the principal retired, the vice-principal had to __________ and manage the school until a permanent replacement was appointed. </b></i>"
+    ],
+    "options": [
+      { "text": "vermilion" },
+      { "text": "stupefaction" },
+      { "text": "fill someone’s shoes" },
+      { "text": "sallied forth" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "What does the word “vermilion” most nearly mean?"
+    ],
+    "options": [
+      { "text": "A sudden rush forward" },
+      { "text": "A bright red colour" },
+      { "text": "A state of confusion or shock" },
+      { "text": "To replace someone in a position" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Which sentence uses the expression “sallied forth” correctly?"
+    ],
+    "options": [
+      { "text": "The sky turned sallied forth as the sun began to set." },
+      { "text": "The soldiers sallied forth from the fort to confront the enemy." },
+      { "text": "She felt great sallied forth after hearing the news." },
+      { "text": "He promised to sallied forth his teacher during her absence." }
+    ],
+    "answer": 1
+  }
+]
+
+
+    }
+  ]
+}
